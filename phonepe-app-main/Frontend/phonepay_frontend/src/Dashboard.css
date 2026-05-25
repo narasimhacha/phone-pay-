@@ -1,0 +1,241 @@
+/* ROOT */
+.app-root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial;
+  background: linear-gradient(135deg, #F09819 0%, #4facfe 100%);
+  min-height: 100vh;
+}
+
+/* HEADER */
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 40px;
+  background: transparent;
+  box-shadow: none;
+}
+
+.brand .logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #ffffff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.brand .college {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* USER AREA */
+.user-area {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.welcome {
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.logout {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(231, 76, 60, 0.2);
+}
+
+.logout:hover {
+  background: #d63828;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(231, 76, 60, 0.3);
+}
+
+/* DASHBOARD LAYOUT */
+.dashboard {
+  max-width: 900px;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+  padding: 0 20px;
+}
+
+/* CARDS */
+.card {
+  width: 100%;
+  max-width: 520px;
+  background: #ffffff;
+  padding: 36px;
+  border-radius: 14px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 50px rgba(0, 0, 0, 0.12);
+}
+
+/* WALLET */
+.wallet-card {
+  text-align: center;
+}
+
+.card-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #1a202c;
+}
+
+.balance {
+  font-size: 46px;
+  font-weight: 800;
+  color: #667eea;
+  margin-bottom: 20px;
+  text-shadow: 0 2px 4px rgba(102, 126, 234, 0.2);
+}
+
+/* INPUTS */
+.wallet-input,
+.send-form input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 16px;
+  border-radius: 10px;
+  border: 2px solid #e4e8ef;
+  font-size: 15px;
+  outline: none;
+  background: #f9fafb;
+  transition: all 0.3s ease;
+}
+
+.wallet-input:focus,
+.send-form input:focus {
+  border-color: #667eea;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1);
+  transform: translateY(-2px);
+}
+
+/* BUTTONS */
+.btn {
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  width: 100%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 15px;
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.25);
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(102, 126, 234, 0.35);
+}
+
+.btn-primary:active {
+  transform: translateY(-1px);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #2ecc71 0%, #1fb864 100%);
+  color: white;
+  padding: 16px;
+  border-radius: 10px;
+  font-size: 16px;
+  width: 100%;
+  box-shadow: 0 8px 20px rgba(46, 204, 113, 0.25);
+}
+
+.btn-success:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(46, 204, 113, 0.35);
+}
+
+.btn-success:active {
+  transform: translateY(-1px);
+}
+
+/* SEND MONEY */
+.send-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.send-form label {
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+/* TRANSACTION HISTORY */
+.transaction-history {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.transaction-history::-webkit-scrollbar {
+  width: 6px;
+}
+
+.transaction-history::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.transaction-history::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
+
+.transaction-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.transaction-item {
+  transition: background-color 0.2s ease;
+  border-radius: 8px;
+}
+
+.transaction-item:hover {
+  background-color: #f9f9ff;
+}
+
+.tx-details {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .app-header {
+    padding: 14px 20px;
+  }
+
+  .dashboard {
+    margin: 20px;
+  }
+
+  .card {
+    padding: 28px;
+  }
+}
